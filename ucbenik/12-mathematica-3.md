@@ -271,15 +271,4 @@ Tako se do zadnjega koraka ukvarjate z eno samo sliko, napake pa najdete, še pr
 
 ## Naloge
 
-% Zvezek z nalogami še ni pripravljen. Predlogi:
-%
-% - Anonimne funkcije: `Select` in `Map` z anonimno funkcijo, na primer števila do 100, ki dajo pri deljenju s 7 ostanek 3.
-% - `NestList` in `FixedPoint`: babilonsko zaporedje x ↦ (x + 2/x)/2; primerjava z Newtonovo metodo za x^2 − 2.
-% - `Fold`: iz seznama dvojiških števk sestavite število; delne vsote vrste 1 − 1/2 + 1/3 − …, narisane z rdečo daljico pri Log[2] (vsota prvih sto členov je 0.688172).
-% - Logistično zaporedje x ↦ r x (1 − x) z drsnikom za r med 2.5 in 4: zaporedje se ustali, niha ali se obnaša kaotično.
-% - Tangenta in normala z drsnikom (lanska naloga).
-% - Ploščina pod grafom z drsnikom za zgornjo mejo: `Filling` in `Show` iz prejšnjega poglavja.
-% - Newtonova metoda z drsnikom za polinom s tremi ničlami; katera začetna vrednost vodi h kateri ničli, primerjava s `FindRoot`.
-% - Dodatno: diagram pajčevine za ponavljanje kosinusa, lomljenka skozi točke {x0, x0}, {x0, x1}, {x1, x1}, …
-%
-% Rešite naloge v [zvezku](12-mathematica-3/mathematica3.nb).
+Rešite naloge v [zvezku](12-mathematica-3/mathematica3.nb).
