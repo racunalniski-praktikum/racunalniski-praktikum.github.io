@@ -69,11 +69,11 @@ Out= {{x -> 2}}
 Za kvadratno enačbo poznate obrazec, ki rešitve izrazi z osnovnimi računskimi operacijami in kvadratnim korenom.
 Za enačbe pete in višjih stopenj takega obrazca v splošnem ni.
 V takih primerih `Solve` rešitev včasih le opiše z izrazom `Root`.
-V prvem delu `#1` stoji namesto neznanke, drugi del pa pove, za katero ničlo gre:
+Zvezek tak izraz pokaže kot okvirček s približkom, na primer `1.17…`, rešitev pa je kljub temu natančna: njeno decimalno vrednost izračunate z `N`.
 
 ```mathematica
 In:= Solve[x^5 - x - 1 == 0, x, Reals]
-Out= {{x -> Root[-1 - #1 + #1^5 &, 1]}}
+Out= {{x -> 1.17…}}
 ```
 
 ### `NSolve`
@@ -147,8 +147,11 @@ Seznam zaporednih celih števil vrne funkcija `Range`, `Length` pa vrne dolžino
 In:= Range[10]
 Out= {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
 
-In:= Length[prastevila]
-Out= 15
+In:= kvadrati = Table[n^2, {n, 1, 10}]
+Out= {1, 4, 9, 16, 25, 36, 49, 64, 81, 100}
+
+In:= Length[kvadrati]
+Out= 10
 ```
 
 Posamezen element seznama vrne funkcija `Part`.
@@ -157,11 +160,11 @@ Običajno jo zapišete krajše, z dvojnimi oglatimi oklepaji za seznamom.
 Simbol `resitve` ima še vedno vrednost iz začetka poglavja, zato v spodnjem primeru `resitve[[2]]` vrne drugo rešitev enačbe, z `/.` pa njeno vrednost:
 
 ```mathematica
-In:= Part[prastevila, 3]
-Out= 5
+In:= Part[kvadrati, 3]
+Out= 9
 
-In:= prastevila[[3]]
-Out= 5
+In:= kvadrati[[3]]
+Out= 9
 
 In:= resitve[[2]]
 Out= {x -> 3}

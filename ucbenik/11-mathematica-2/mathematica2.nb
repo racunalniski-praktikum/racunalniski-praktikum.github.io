@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       154,          7]
-NotebookDataLength[     18773,        486]
-NotebookOptionsPosition[     15651,        442]
-NotebookOutlinePosition[     16083,        459]
-CellTagsIndexPosition[     16040,        456]
+NotebookDataLength[     18800,        486]
+NotebookOptionsPosition[     15678,        442]
+NotebookOutlinePosition[     16110,        459]
+CellTagsIndexPosition[     16067,        456]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -70,7 +70,7 @@ s funkcijo ",
 
 Cell[BoxData[{
  RowBox[{"Clear", "[", 
-  RowBox[{"premica", ",", " ", "tocki", ",", " ", "resitev"}], "]"}], "\n", 
+  RowBox[{"premica", ",", " ", "tocki", ",", " ", "enacbi", ",", " ", "resitev"}], "]"}], "\n", 
  RowBox[{
   RowBox[{"premica", " ", "=", " ", 
    RowBox[{"y", " ", "==", " ", 
@@ -401,7 +401,7 @@ ugotovite, ali gre za minimum ali maksimum.\n7. S funkcijo ",
  StyleBox["Filling -> Axis", "Code"],
  ". Oba grafa nari\[SHacek]ite v isti koordinatni sistem s funkcijo ",
  StyleBox["Show", "Code"],
- ".\n10. Na istem intervalu nari\[SHacek]ite graf funkcije ",
+ ".\n10. Na intervalu med ni\[CHacek]lama nari\[SHacek]ite graf funkcije ",
  Cell[BoxData[
   FormBox["f", TraditionalForm]],ExpressionUUID->
   "959513c2-355c-44af-a8d6-3171d9ffd989"],
@@ -414,7 +414,7 @@ ugotovite, ali gre za minimum ali maksimum.\n7. S funkcijo ",
 nastavitve ",
  StyleBox["Filling", "Code"],
  ", v razdelku ",
- StyleBox["Applications",
+ StyleBox["Scope",
   FontSlant->"Italic"],
  ". Izra\[CHacek]unajte \[SHacek]e plo\[SHacek]\[CHacek]ino tega \
 obmo\[CHacek]ja."
