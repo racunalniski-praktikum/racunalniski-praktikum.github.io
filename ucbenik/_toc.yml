@@ -24,7 +24,7 @@ parts:
   chapters:
   - file: 10-mathematica-1.md
   - file: 11-mathematica-2.md
-#   - file: 12-mathematica-3.md
+  - file: 12-mathematica-3.md
 #   - file: 13-animiranje-vektorji-matrike.md
 - caption: Plonkci in ostali dodatki
   chapters:
