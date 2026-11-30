@@ -180,7 +180,7 @@ In:= ListPlot[
 :::
 
 Funkcija `ListLinePlot` točke poveže v lomljenko.
-Lomljenka zaporedja iz razdelka o `FixedPoint` pokaže, kako se členi izmenično približujejo negibni točki kosinusa.
+Lomljenka zaporedja iz razdelka o `FixedPoint` pokaže, kako se členi negibni točki kosinusa približujejo izmenično od zgoraj in od spodaj.
 Nastavitev `PlotRange -> All` prikaže vse točke, tudi prve tri, ki so daleč od ostalih:
 
 ```mathematica
@@ -192,7 +192,7 @@ In:= ListLinePlot[NestList[Cos, 1., 20], PlotRange -> All]
 :align: center
 ![Lomljenka skozi prvih enaindvajset členov zaporedja, ki se izmenično nad in pod vrednostjo 0.739 približujejo negibni točki kosinusa](12-mathematica-3/ponavljanje-kosinusa.png)
 
-&nbsp; Členi zaporedja se izmenično približujejo negibni točki
+&nbsp; Členi zaporedja se negibni točki približujejo izmenično od zgoraj in od spodaj
 :::
 
 ## Animiranje
