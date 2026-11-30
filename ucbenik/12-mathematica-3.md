@@ -181,7 +181,7 @@ In:= ListPlot[
 
 Funkcija `ListLinePlot` točke poveže v lomljenko.
 Lomljenka zaporedja iz razdelka o `FixedPoint` pokaže, kako se členi izmenično približujejo negibni točki kosinusa.
-Nastavitev `PlotRange -> All` prikaže vse točke, tudi prvi dve, ki sta daleč od ostalih:
+Nastavitev `PlotRange -> All` prikaže vse točke, tudi prve tri, ki so daleč od ostalih:
 
 ```mathematica
 In:= ListLinePlot[NestList[Cos, 1., 20], PlotRange -> All]
