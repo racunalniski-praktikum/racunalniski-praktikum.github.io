@@ -6,65 +6,7 @@
 - [Visual Studio Code](namestitev:vscode).
 `````
 
-## 1. naloga: postavite spletno stran
-
-To nalogo lahko naredite tudi doma.
-
-Spletno stran lahko postavite kar iz repozitorija na GitHubu: tako je postavljen tudi ta učbenik.
-V tej nalogi boste postavili svojo stran.
-
-1. [Naredite nov repozitorij](git:init) z imenom `⟨uporabnisko-ime⟩.github.io`:
-   niz `⟨uporabnisko-ime⟩` zamenjajte z vašim uporabniškim imenom na GitHubu.
-   Če boste repozitorij poimenovali drugače, bo vaša spletna stran stala
-   na drugem naslovu, kot bo zahtevala domača naloga.
-   Repozitorij klonirajte z urejevalnikom VSCode.
-2. V repozitoriju naredite novo HTML datoteko z imenom `index.html`.
-   Ime je pomembno, spletna stran sicer ne bo delovala.
-   V datoteko lahko prilepite spodnjo vsebino in jo po želji popravite.
-   ```html
-   <!DOCTYPE html>
-   <html lang="sl">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Moja spletna stran</title>
-      <style>
-         body {
-            font-family: Arial, sans-serif;
-            color: #333;
-            text-align: center;
-            padding: 20px;
-         }
-         h1 {
-            color: #0077cc;
-            margin-bottom: 20px;
-         }
-         p {
-            font-size: 1.2em;
-            margin-bottom: 10px;
-         }
-      </style>
-   </head>
-   <body>
-      <h1>Naslov polepša stran</h1>
-      <p>Tu lahko kaj napišete, ali pa tudi ne.</p>
-   </body>
-   </html>
-   ```
-3. [Zabeležite spremembe](git:osnovni-ukazi) in jih pošljite na strežnik.
-4. V brskalniku obiščite svoj repozitorij in pojdite na zavihek _Settings_.
-5. V stranskem meniju izberite _Pages_.
-6. V razdelku _Build and deployment_ pod _Branch_ izberite glavno vejo
-   (`main` ali `master`) in kliknite na gumb _Save_.
-7. Čez nekaj časa (do 10 minut) se bo stran posodobila z naslovom 
-   vaše spletne strani, ki bi moral biti `⟨uporabnisko-ime⟩.github.io`.
-   Pisalo bo _"Your site is live at ..."_.
-
-Če boste urejali katero od datotek spletne strani, ter zabeležene spremembe
-poslali na strežnik, se bo v nekaj minutah (ponavadi hitreje, kot v desetih)
-posodobila tudi spletna stran.
-
-## 2. naloga: ukazna vrstica, urejevalnik in Git
+## 1. naloga: ukazna vrstica, urejevalnik in Git
 
 Spodaj so navodila za prvi del te naloge.
 Navodila za drugi del boste dobili na naslovu, ki ga boste našli na koncu prvega dela.

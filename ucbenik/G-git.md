@@ -267,6 +267,44 @@ To se naredi tako, da poiščete identifikator zadeve
 ([dokumentacija](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword)),
 ki ji sledi Id. Primeri ustreznih sporočil: `closes #1`, `Opravljeno, resolve #42` in `fix #8, zdaj pa zares`. Primeri neustreznih sporočil: `zapri #13`, `Tako ne gre, fix #⟨507⟩`, ali `resolved 37`.
 
+(git:pages)=
+## Spletna stran z GitHub Pages
+
+Spletno stran lahko postavite kar iz repozitorija na GitHubu: tako je postavljen tudi ta učbenik.
+Storitev se imenuje _GitHub Pages_.
+Vse spodnje korake naredite v brskalniku, na GitHubu.
+
+1. Naredite nov repozitorij (zgoraj desno kliknite _+_ in izberite _New repository_) z imenom `⟨uporabnisko-ime⟩.github.io`,
+   kjer je `⟨uporabnisko-ime⟩` vaše uporabniško ime na GitHubu.
+   Repozitorij naj bo _Public_, stikalo _Add README_ pa pustite izklopljeno.
+   Če repozitorij poimenujete drugače, bo stran stala na naslovu `https://⟨uporabnisko-ime⟩.github.io/⟨ime-repozitorija⟩`.
+2. Na strani novega repozitorija poiščite stavek _Get started by creating a new file or uploading an existing file_
+   in kliknite povezavo _creating a new file_.
+3. V polje za ime datoteke napišite `index.html`.
+   Ime je pomembno: to datoteko GitHub pokaže na naslovu strani.
+   V urejevalnik pod imenom prilepite spodnjo predlogo in jo po želji spremenite.
+   ```html
+   <!DOCTYPE html>
+   <html lang="sl">
+     <head>
+       <meta charset="UTF-8">
+       <title>Moja spletna stran</title>
+     </head>
+     <body>
+       <h1>Moja spletna stran</h1>
+       <p>Tu lahko kaj napišete.</p>
+     </body>
+   </html>
+   ```
+4. Kliknite _Commit changes..._ in v oknu, ki se odpre, še enkrat _Commit changes_.
+   Tako datoteko zabeležite neposredno na GitHubu.
+5. Odprite zavihek _Settings_ in v stranskem meniju izberite _Pages_.
+6. V razdelku _Build and deployment_ pod _Branch_ izberite vejo `main` in kliknite _Save_.
+7. Počakajte nekaj minut (lahko tudi do deset) in v brskalniku odprite naslov `https://⟨uporabnisko-ime⟩.github.io`.
+
+Ko v repozitoriju pozneje zabeležite spremembo, se v nekaj minutah posodobi tudi spletna stran.
+Če želite stran urejati v VSCode, repozitorij [klonirajte](git:init).
+
 (git:konflikti)=
 ## Združevanje sprememb in konflikti
 
