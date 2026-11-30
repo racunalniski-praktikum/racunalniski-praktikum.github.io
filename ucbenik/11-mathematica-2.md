@@ -183,6 +183,14 @@ Za pogoste dele seznama ima Mathematica tudi posebne funkcije:
 * `Rest` vrne seznam brez prvega elementa,
 * `Most` vrne seznam brez zadnjega elementa.
 
+Seznam lahko vsebuje tudi sezname, kot jih je zgoraj vrnil klic `Table` z rešitvami enačbe $x^2 = a$.
+Funkcija `Flatten` odstrani notranje oklepaje in vrne en sam seznam z vsemi elementi:
+
+```mathematica
+In:= Flatten[Table[x /. Solve[x^2 == a, x], {a, 1, 4}]]
+Out= {-1, 1, -Sqrt[2], Sqrt[2], -Sqrt[3], Sqrt[3], -2, 2}
+```
+
 ### `Select`
 
 Funkcija `Select` iz seznama izbere elemente, ki izpolnjujejo pogoj.
