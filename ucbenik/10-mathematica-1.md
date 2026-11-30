@@ -239,6 +239,9 @@ Seznam `{x, 0, 3}` pove, da `x` teče od `0` do `3`, enako kot pri vsoti.
 
 Če podčrtaj pozabite, funkcija ne deluje: `f[3]` ostane `f[3]`.
 
+Funkcijo lahko zapišete tudi za njenim argumentom, ločeno z `//`: `3 // f` je isto kot `f[3]`.
+Tako pogosto zapišete funkcijo, ki rezultat le še pretvori: `Sqrt[8] // N` vrne `2.82843`, enako kot `N[Sqrt[8]]`.
+
 ## Risanje
 
 Mathematica nariše dve vrsti slik: grafe, ki jih izračuna iz predpisa funkcije, in slike, ki jih sami sestavite iz geometrijskih objektov.

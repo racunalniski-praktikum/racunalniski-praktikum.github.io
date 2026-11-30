@@ -154,10 +154,10 @@ In:= Length[kvadrati]
 Out= 10
 ```
 
-Posamezen element seznama vrne funkcija `Part`.
-Prvi argument je seznam, drugi pa mesto elementa v njem; elementi so oštevilčeni od `1` naprej.
-Običajno jo zapišete krajše, z dvojnimi oglatimi oklepaji za seznamom.
-Simbol `resitve` ima še vedno vrednost iz začetka poglavja, zato v spodnjem primeru `resitve[[2]]` vrne drugo rešitev enačbe, z `/.` pa njeno vrednost:
+Posamezen element seznama vrne funkcija `Part`, ki ji podate seznam in mesto elementa v njem.
+Elementi so oštevilčeni od `1` naprej.
+Namesto `Part[kvadrati, 3]` običajno pišete krajše `kvadrati[[3]]`, z dvojnimi oglatimi oklepaji.
+Tako izberete tudi eno od rešitev enačbe:
 
 ```mathematica
 In:= Part[kvadrati, 3]
@@ -166,16 +166,26 @@ Out= 9
 In:= kvadrati[[3]]
 Out= 9
 
-In:= resitve[[2]]
-Out= {x -> 3}
+In:= koreni = Solve[x^2 == 4, x]
+Out= {{x -> -2}, {x -> 2}}
 
-In:= x /. resitve[[2]]
-Out= 3
+In:= koreni[[2]]
+Out= {x -> 2}
+
+In:= x /. koreni[[2]]
+Out= 2
 ```
+
+Za pogoste dele seznama ima Mathematica tudi posebne funkcije:
+
+* `First` vrne prvi element,
+* `Last` vrne zadnji element,
+* `Rest` vrne seznam brez prvega elementa,
+* `Most` vrne seznam brez zadnjega elementa.
 
 ### `Select`
 
-Funkcija `Select` iz seznama izbere elemente, ki izpolnjujejo pogoj
+Funkcija `Select` iz seznama izbere elemente, ki izpolnjujejo pogoj.
 Drugi argument funkcije `Select` je pogoj: funkcija, ki za vsak element vrne `True` ali `False`.
 Takim funkcijam pravimo predikati.
 Imena vgrajenih predikatov se končajo s `Q` (angl. _question_), na primer `PrimeQ`, `EvenQ` in `OddQ`.
@@ -360,8 +370,11 @@ Funkcija `Point` s seznamom točk nariše vse točke hkrati.
 Nastavitev `Filling -> Axis` pobarva območje med grafom in abscisno osjo:
 
 ```mathematica
-In:= graf1 = Plot[1 - x^2, {x, -2, 2},
-  Epilog -> {Red, PointSize[Large], Point[{{-1, 0}, {1, 0}}]}]
+In:= graf1 = Plot[
+  1 - x^2,
+  {x, -2, 2},
+  Epilog -> {Red, PointSize[Large], Point[{{-1, 0}, {1, 0}}]}
+]
 
 In:= graf2 = Plot[1 - x^2, {x, -1, 1}, Filling -> Axis]
 ```
