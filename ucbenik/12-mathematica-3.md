@@ -105,7 +105,7 @@ Out= {1., 0.540302, 0.857553, 0.65429, 0.79348, 0.701369,
 
 Členi tega zaporedja se približujejo številu, ki ga kosinus ne spremeni, oz. _negibni točki_ (angl. _fixed point_) kosinusa.
 Tako točko lahko izračunate s funkcijo `FixedPoint`, ki sprejme funkcijo in začetno vrednost.
-Pomembno je, da za začetno vrednost uporabite decimalno piko, da bo Mathematica računala numerično.
+Pomembno je, da začetno vrednost zapišete z decimalno piko, da bo Mathematica računala numerično.
 Z natančno začetno vrednostjo `1` kosinusa ne izračuna, ampak sestavlja vse daljše izraze. Ker se ti izrazi nikoli ne ponovijo, se `FixedPoint` z natančno začetno vrednostjo nikoli ne ustavi.
 
 ```mathematica
