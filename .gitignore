@@ -27,3 +27,6 @@ __pycache__/
 # OS / editor
 .DS_Store
 *~
+
+# Excel lock files, present while a workbook is open
+~$*
