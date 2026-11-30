@@ -513,7 +513,7 @@ Definirajte funkcijo ",
    TagBox["r",
     HoldForm], TraditionalForm]],ExpressionUUID->
   "524b9f43-82df-43a5-9feb-723c39a5028f"],
- " za vsak primer. Zaporedje konvergira, ima dve stekali\[SHacek]\[CHacek]i, \
+ " za vsak primer: zaporedje konvergira, ima dve stekali\[SHacek]\[CHacek]i, \
 ima \[SHacek]tiri stekali\[SHacek]\[CHacek]a ali pa se obna\[SHacek]a kaoti\
 \[CHacek]no."
 }], "Text",ExpressionUUID->"de8cd666-6c7b-45cd-ba74-0649fa148e2d"],
