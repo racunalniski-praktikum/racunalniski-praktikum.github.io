@@ -255,7 +255,7 @@ In:= Plot[
 ]
 ```
 
-Na koncu število `1` povsod zamenjate s simbolom `a` in sliko ovijete v `Manipulate` z drsnikom za `a`:
+Na koncu število `1` povsod zamenjate s simbolom `a` in sliko animirate z `Manipulate` z drsnikom za `a`:
 
 ```mathematica
 In:= Manipulate[
