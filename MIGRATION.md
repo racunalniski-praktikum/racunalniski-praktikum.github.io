@@ -477,8 +477,11 @@ what weeks 2 and 3 hold is proposed, not agreed.
     points, two list tasks, `odvod` extended, a die thrown with `=` and with `:=`, and
     one function analysis in ten steps.
 - **Week 3: a whole task, then a parameter that moves.** The student builds the
-  static picture from the pieces of weeks 1 and 2, then wraps it in `Manipulate`,
-  which is `Table` with a slider. (Proposed.)
+  static picture from the pieces of weeks 1 and 2, then puts it in `Manipulate`,
+  which is `Table` with a slider. (Written as chapter 12.)
+  - Anonymous functions (`|->`, `# &`), `Nest`, `NestList` and `FixedPoint`, `Fold`,
+    `FoldList` and `Accumulate`, `ListPlot` and `ListLinePlot`, `Manipulate`, with the
+    tangent and Newton's method as worked examples.
   - Last year's tangent, perpendicular and implicit-curve exercises are of this kind.
 
 **The test for week 1** (proposed): a thing is a week-1 basic if a later week
@@ -490,7 +493,6 @@ what takes last year's polynomial exercises out of it.
 - Plot options (`AspectRatio`), `ParametricPlot`, `ContourPlot`.
 - One-sided limits, infinite sums, `Simplify`.
 - Polynomials: `Factor` with an extension, `Expand`, `Collect`, `Exponent`.
-- Anonymous functions (`Function`, `|->`, `# &`), for reading the documentation.
 - Vectors: dot and cross product, length, the equation of a plane. Matrices:
   determinant, eigenvalues, eigenvectors, diagonalisation. Symbolic proofs of
   identities.
@@ -498,11 +500,12 @@ what takes last year's polynomial exercises out of it.
   `NIntegrate`, regions and `Area`, `Probability`, `Minimize` and `Maximize`,
   `DiscretePlot`, the Monte Carlo method.
 
-**Status.** Week 1 is published as `ucbenik/10-mathematica-1.md`, with its
-exercise notebook `mathematica1.nb`. Its examples were run in Mathematica 15.0.
-Week 2 is drafted on the branch `mathematica-2` as `ucbenik/11-mathematica-2.md`,
-with its exercise notebook `mathematica2.nb`. Both exercise notebooks are generated
-from their solutions in `zbornica` with `orodja/izrocek.wls`.
+**Status.** Weeks 1 and 2 are published as `ucbenik/10-mathematica-1.md` and
+`ucbenik/11-mathematica-2.md`, with their exercise notebooks `mathematica1.nb` and
+`mathematica2.nb`. The examples of week 1 were run in Mathematica 15.0. Week 3 is
+written as `ucbenik/12-mathematica-3.md`, with its exercise notebook
+`mathematica3.nb`, and is published after a playtest. The exercise notebooks are
+generated from their solutions in `zbornica` with `orodja/izrocek.wls`.
 
 ### 10. Mathematica — why do you trust it?
 
