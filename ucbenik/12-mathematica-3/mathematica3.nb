@@ -189,7 +189,7 @@ kot v poglavju.\n",
  "2. S funkcijo ",
  StyleBox["Map", "Code"],
  " vsak par zamenjajte s kvocientom njegovega drugega in prvega \
-\[CHacek]lena. Kvociente pretvorite v decimalna \[SHacek]tevila s funkcijo ",
+elementa. Kvociente pretvorite v decimalna \[SHacek]tevila s funkcijo ",
  StyleBox["N", "Code"],
  ".\n",
  "3. \[CapitalCHacek]e je ",
