@@ -275,7 +275,7 @@ Storitev se imenuje _GitHub Pages_.
 Vse spodnje korake naredite v brskalniku, na GitHubu.
 
 1. Naredite nov repozitorij (zgoraj desno kliknite _+_ in izberite _New repository_) z imenom `⟨uporabnisko-ime⟩.github.io`,
-   kjer je `⟨uporabnisko-ime⟩` vaše uporabniško ime na GitHubu.
+   kjer je `⟨uporabnisko-ime⟩` vaše uporabniško ime na GitHubu, zapisano s samimi malimi črkami.
    Repozitorij naj bo _Public_, stikalo _Add README_ pa pustite izklopljeno.
    Če repozitorij poimenujete drugače, bo stran stala na naslovu `https://⟨uporabnisko-ime⟩.github.io/⟨ime-repozitorija⟩`.
 2. Na strani novega repozitorija poiščite stavek _Get started by creating a new file or uploading an existing file_
