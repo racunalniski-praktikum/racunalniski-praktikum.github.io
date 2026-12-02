@@ -20,12 +20,12 @@ V pravokotnem trikotniku s katetama \(a\) in \(b\) ter hipotenuzo \(c\) velja
 
 Če še vedno ne dela, preverite, da ste [namestili vse programe](namestitev:latex).
 1. V ukazni vrstici preverite, ali se odzove Perl z `perl -v` (to izpiše verzijo).
-2. Ali imate nameščeno distribucijo LaTeX-a za vaš operacijski sistem (MikTeX/MacTeX/...)? Namestitev lahko preverite v ukazni vrstici z ukazoma `pdflatex -version` in `latexmk -version`. Če se izpišeta verziji programov, je to dobro.
+2. Ali imate nameščeno distribucijo LaTeX-a za vaš operacijski sistem (MiKTeX/MacTeX/...)? Namestitev lahko preverite v ukazni vrstici z ukazoma `pdflatex -version` in `latexmk -version`. Če se izpišeta verziji programov, je to dobro.
 3. Ali imate nameščeno razširitev za VSCode LaTeX Workshop?
 4. Ali ste ponovno zagnali računalnik, odkar ste namestili zgornje programe? Če ne, to naredite zdaj.
-5. Na Windows odprite program MikTeX Console in poiščite posodobitve (_Check for updates_) in jih po potrebi namestite.
+5. Na Windows odprite program MiKTeX Console in poiščite posodobitve (_Check for updates_) in jih po potrebi namestite.
 6. Pogosto pomaga tudi, če zaprete in ponovno zaženete VSCode.
 
 ### Nekatere pogoste težave (Windows)
 
-- [`The Perl interpreter could not be found.`](https://tex.stackexchange.com/questions/158796/miktex-and-perl-scripts-and-one-python-script): preverite, da imate res nameščen Perl in da operacijski sistem ve, [kje je](https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows). Poti ne spreminjajte sami. Pogosto zadošča, da ponovno zaženete računalnik.
+- [`The Perl interpreter could not be found.`](https://tex.stackexchange.com/questions/158796/miktex-and-perl-scripts-and-one-python-script): preverite, da imate res nameščen Perl in da operacijski sistem ve, [kje je](https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows). Pogosto zadošča, da ponovno zaženete računalnik; če to ne pomaga, Perl dodajte v `PATH` po [navodilih](faq:path).
