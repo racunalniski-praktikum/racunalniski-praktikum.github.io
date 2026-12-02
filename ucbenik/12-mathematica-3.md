@@ -122,15 +122,15 @@ Funkcija `Fold` sprejme funkcijo dveh argumentov, začetno vrednost in seznam.
 Funkcijo najprej uporabi na začetni vrednosti in prvem elementu seznama, nato na rezultatu in drugem elementu in tako naprej do konca seznama.
 Za razliko od `Nest` funkcija torej poleg dosedanjega rezultata dobi še naslednji element seznama.
 `FoldList` vrne seznam vseh vmesnih rezultatov, vključno z začetno vrednostjo.
-Spodnji klic iz seznama števk sestavi število tako, da 
-anonimna funkcija dosedanjo vrednost `v` pomnoži z 10 in ji prišteje naslednjo števko `c`.
+Spodnja klica iz seznama števk sestavita število tako, da anonimna funkcija dosedanjo vrednost `v` pomnoži z 10 in ji prišteje naslednjo števko `c`.
+`Fold` vrne končno število, `FoldList` pa seznam vmesnih rezultatov.
 
 ```mathematica
-In:= FoldList[{v, c} |-> 10 v + c, 0, {1, 2, 3}]
-Out= {0, 1, 12, 123}
-
 In:= Fold[{v, c} |-> 10 v + c, 0, {1, 2, 3}]
 Out= 123
+
+In:= FoldList[{v, c} |-> 10 v + c, 0, {1, 2, 3}]
+Out= {0, 1, 12, 123}
 ```
 
 Delne vsote seznama dobite, če dosedanji vsoti prištejete naslednji element. Anonimna funkcija `{s, a} |-> s + a` je seštevanje, ki ga običajno zapišete z znakom `+`, v Mathematici pa ima ime `Plus`. `FoldList` pred delnimi vsotami vrne še začetno vrednost (v spodnjem primeru je to `0`).
