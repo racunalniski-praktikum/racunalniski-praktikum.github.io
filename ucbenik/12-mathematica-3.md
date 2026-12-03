@@ -290,7 +290,8 @@ In:= Manipulate[
     NestList[x |-> x - f[x]/f'[x], x0, 8],
     PlotRange -> {-3, 3}
   ],
-  {x0, -3, 3}
+  {x0, -3, 3} (* Pri x0 = 0 je odvod enak 0, zato
+    Mathematica javi napako, ker deli z 0. To je v redu. *)
 ]
 ```
 
