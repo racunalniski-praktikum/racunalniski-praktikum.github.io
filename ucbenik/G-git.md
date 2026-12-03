@@ -299,7 +299,8 @@ Vse spodnje korake naredite v brskalniku, na GitHubu.
 4. Kliknite _Commit changes..._ in v oknu, ki se odpre, še enkrat _Commit changes_.
    Tako datoteko zabeležite neposredno na GitHubu.
 5. Odprite zavihek _Settings_ in v stranskem meniju izberite _Pages_.
-6. V razdelku _Build and deployment_ pod _Branch_ izberite vejo `main` in kliknite _Save_.
+6. Če v razdelku _Build and deployment_ pod _Branch_ piše _None_, izberite vejo `main` in kliknite _Save_.
+   Če je tam že izbrana veja `main`, je stran že vklopljena.
 7. Počakajte nekaj minut (lahko tudi do deset) in v brskalniku odprite naslov `https://⟨uporabnisko-ime⟩.github.io`.
 
 Ko v repozitoriju pozneje zabeležite spremembo, se v nekaj minutah posodobi tudi spletna stran.
