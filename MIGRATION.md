@@ -79,7 +79,7 @@ until the target structure is agreed.
 | 11 | Pogoste napake v LaTeXu | B: `08-poprava/` | split across L5–L8 | TBD | [J] no longer one lecture — becomes ten-minute openers (C4) |
 | 12 | Preglednice | A: `ucbenik/09-preglednice{.md,/}` (was `10-razpredelnice`); B: `09-excel/` | L9 | `ucbenik/09-preglednice{.md,/}` | [J] no deck, by design — taught live in Excel (G1); `predavanja/09-preglednice/` keeps the four-task 2025/26 results until the 2026/27 results exist (G5) |
 | 13 | Mathematica | A: `ucbenik/10-mathematica-1{.md,/}` (was `11-racunanje-z-mathematico`), `ucbenik/{12,13}-*{.md,/}`; B: `10-mathematica/` | L10 + L11 + L12 (+ L13–14) | TBD | [J] three tool-tour chapters become three argued lectures — a rewrite, not a move (C5); no deck, by design — taught live (G1); rewrite rules are missing everywhere (G6) |
-| 14 | Dodatki / plonkci (A–H) | A: `ucbenik/{A..H}-*.md` | support | TBD | [M] except `H-regex.md` → L2 (C6) and `A-programska-oprema.md`, which needs new entries (G3) |
+| 14 | Dodatki / plonkci (A–H) | A: `ucbenik/{A..H}-*.md` | support | TBD | [M] except `A-programska-oprema.md`, which needs new entries (G3); `H-regex.md` is now the regex cheat sheet for L2 (C6) |
 | 15 | Slide infrastructure | B: `pomozno/` | all | TBD | [J] blocked on the slides-technology decision |
 | 16 | Book build config | A: `ucbenik/{_config.yml,_toc.yml,_toc-plan.yml,myst.yml,_static/,extensions/}` | — | TBD | [J] blocked on jupyter-book vs mystmd; both TOCs still list CSS (C2) |
 | 17 | Cleanup | A: `ucbenik/00-razno/` | — | — | [M] likely delete, after checking nothing references it |
@@ -684,9 +684,9 @@ textbook chapters, so it inherits the mismatch.
 The largest single shift: the old chapter 1 (`01-vscode-in-terminal`) becomes two
 lectures, so every later number moves.
 
-Also: `A: ucbenik/H-regex.md` is a five-line stub (`capture group`, `?`, `*`, `[|]`)
-that no table of contents includes. Regexes are now a named part of lecture 2, so
-this stub is either the seed of that material or is deleted.
+Also: `A: ucbenik/H-regex.md` was a five-line stub (`capture group`, `?`, `*`, `[|]`).
+Regexes are now a named part of lecture 2 (chapter 2, *Regularni izrazi*), and the
+stub became a cheat sheet for them (2026-12-03).
 
 ### Gaps — the plan needs material that does not exist
 

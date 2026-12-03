@@ -159,7 +159,7 @@ grep -c -E "Grozd|Gornik" podnapisi.srt  # samo število takih vrstic
 
 Regularni izrazi obstajajo v več različicah, ki se razlikujejo v podrobnostih.
 Nekatere na primer nimajo posebnega vzorca za števke, zato jih je treba opisati z `[0-9]`; `grep` pozna izbiro `|` in skupine šele z možnostjo `-E` (angl. _extended_).
-Tu smo opisali le majhen del; kar boste še potrebovali, boste našli sami.
+Tu smo opisali le majhen del; pogostejše vzorce smo zbrali v [plonkcu za regularne izraze](plonkec:regex), kar boste še potrebovali, pa boste našli sami.
 
 ## 1. naloga: škrati
 
