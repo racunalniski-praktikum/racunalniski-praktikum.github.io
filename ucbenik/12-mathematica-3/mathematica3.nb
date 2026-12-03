@@ -148,14 +148,15 @@ ne neha spreminjati, in od dobljenega \[SHacek]tevila od\[SHacek]tejte ",
  StyleBox["FixedPoint", "Code"],
  " ponovite z za\[CHacek]etno vrednostjo ",
  StyleBox["1", "Code"],
- ", brez decimalne pike. Ko po nekaj sekundah vidite, da se izvajanje ne kon\
+ ", brez decimalne pike. Ko po dveh ali treh sekundah vidite, da se izvajanje ne kon\
 \[CHacek]a, ga prekinite z ",
  StyleBox["Evaluation",
   FontWeight->"Bold"],
  " > ",
  StyleBox["Abort Evaluation",
   FontWeight->"Bold"],
- " ali s tipkama Alt in pika (na macOS Cmd in pika). Nato s funkcijo ",
+ " ali s tipkama Alt in pika (na macOS Cmd in pika). Izvajanje se lahko \
+ustavi \[SHacek]ele nekaj sekund pozneje. Nato s funkcijo ",
  StyleBox["NestList", "Code"],
  " naredite pet korakov z za\[CHacek]etno vrednostjo ",
  StyleBox["1", "Code"],
