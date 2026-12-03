@@ -76,6 +76,8 @@ Primeri v njej so celice, ki jih lahko spremenite in izvedete.
 ## Osnovna sintaksa
 
 Matematične izraze pišete precej podobno kot v LaTeXu: `x^2` ostane `x^2`, `\sin x` pa postane `Sin[x]`.
+Potenco lahko zapišete tudi tako kot na papirju, z eksponentom nad vrstico: pritisnite <kbd>Ctrl</kbd>+<kbd>6</kbd>, vpišite eksponent in iz njega izstopite s puščico <kbd>→</kbd>.
+Mathematica tako zapisano potenco razume enako kot `x^2`.
 Množenje zapišete z zvezdico ali s presledkom: `2 x` in `a b` sta produkta.
 Zapis `ab` brez presledka je en sam simbol z imenom `ab`.
 
