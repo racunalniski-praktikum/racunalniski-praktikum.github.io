@@ -263,9 +263,9 @@ Ko je razprava zaključena, lahko avtorji repozitorija _issue_ zaprejo.
 se to označi v sporočilu vnosa.
 To se naredi tako, da poiščete identifikator zadeve
 (to je številka za znakom `#`, ki stoji za naslovom, kot na primer `#14` 
-[tule](https://github.com/racunalniski-praktikum/racunalniski-praktikum.github.io/issues/14). Nato ustvarite vnos s sporočilom, ki vsebuje niz `⟨kljucna-beseda⟩ #⟨id⟩` z eno od ključnih besed `close`, `closes`, `closed`, `fix`, `fixes`, `fixed`, `resolve`, `resolves`, `resolved` 
+[tule](https://github.com/racunalniski-praktikum/racunalniski-praktikum.github.io/issues/14)). Nato ustvarite vnos s sporočilom, ki vsebuje niz `⟨kljucna-beseda⟩ #⟨id⟩` z eno od ključnih besed `close`, `closes`, `closed`, `fix`, `fixes`, `fixed`, `resolve`, `resolves`, `resolved` 
 ([dokumentacija](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword)),
-ki ji sledi Id. Primeri ustreznih sporočil: `closes #1`, `Opravljeno, resolve #42` in `fix #8, zdaj pa zares`. Primeri neustreznih sporočil: `zapri #13`, `Tako ne gre, fix #⟨507⟩`, ali `resolved 37`.
+ki ji sledi id. Primeri ustreznih sporočil: `closes #1`, `Opravljeno, resolve #42` in `fix #8, zdaj pa zares`. Primeri neustreznih sporočil: `zapri #13`, `Tako ne gre, fix #⟨507⟩`, ali `resolved 37`.
 
 (git:pages)=
 ## Spletna stran z GitHub Pages
