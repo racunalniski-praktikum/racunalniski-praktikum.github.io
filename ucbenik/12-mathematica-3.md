@@ -105,7 +105,7 @@ Out= {1., 0.540302, 0.857553, 0.65429, 0.79348, 0.701369,
 
 Členi tega zaporedja se približujejo številu, ki ga kosinus ne spremeni, oz. _negibni točki_ (angl. _fixed point_) kosinusa.
 Tako točko lahko izračunate s funkcijo `FixedPoint`, ki sprejme funkcijo in začetno vrednost.
-Pomembno je, da za začetno vrednost uporabite decimalno piko, da bo Mathematica računala numerično.
+Pomembno je, da začetno vrednost zapišete z decimalno piko, da bo Mathematica računala numerično.
 Z natančno začetno vrednostjo `1` kosinusa ne izračuna, ampak sestavlja vse daljše izraze. Ker se ti izrazi nikoli ne ponovijo, se `FixedPoint` z natančno začetno vrednostjo nikoli ne ustavi.
 
 ```mathematica
@@ -122,15 +122,15 @@ Funkcija `Fold` sprejme funkcijo dveh argumentov, začetno vrednost in seznam.
 Funkcijo najprej uporabi na začetni vrednosti in prvem elementu seznama, nato na rezultatu in drugem elementu in tako naprej do konca seznama.
 Za razliko od `Nest` funkcija torej poleg dosedanjega rezultata dobi še naslednji element seznama.
 `FoldList` vrne seznam vseh vmesnih rezultatov, vključno z začetno vrednostjo.
-Spodnji klic iz seznama števk sestavi število tako, da 
-anonimna funkcija dosedanjo vrednost `v` pomnoži z 10 in ji prišteje naslednjo števko `c`.
+Spodnja klica iz seznama števk sestavita število tako, da anonimna funkcija dosedanjo vrednost `v` pomnoži z 10 in ji prišteje naslednjo števko `c`.
+`Fold` vrne končno število, `FoldList` pa seznam vmesnih rezultatov.
 
 ```mathematica
-In:= FoldList[{v, c} |-> 10 v + c, 0, {1, 2, 3}]
-Out= {0, 1, 12, 123}
-
 In:= Fold[{v, c} |-> 10 v + c, 0, {1, 2, 3}]
 Out= 123
+
+In:= FoldList[{v, c} |-> 10 v + c, 0, {1, 2, 3}]
+Out= {0, 1, 12, 123}
 ```
 
 Delne vsote seznama dobite, če dosedanji vsoti prištejete naslednji element. Anonimna funkcija `{s, a} |-> s + a` je seštevanje, ki ga običajno zapišete z znakom `+`, v Mathematici pa ima ime `Plus`. `FoldList` pred delnimi vsotami vrne še začetno vrednost (v spodnjem primeru je to `0`).
@@ -180,7 +180,7 @@ In:= ListPlot[
 :::
 
 Funkcija `ListLinePlot` točke poveže v lomljenko.
-Lomljenka zaporedja iz razdelka o `FixedPoint` pokaže, kako se členi izmenično približujejo negibni točki kosinusa.
+Lomljenka zaporedja iz razdelka o `FixedPoint` pokaže, kako se členi negibni točki kosinusa približujejo izmenično od zgoraj in od spodaj.
 Nastavitev `PlotRange -> All` prikaže vse točke, tudi prve tri, ki so daleč od ostalih:
 
 ```mathematica
@@ -192,7 +192,7 @@ In:= ListLinePlot[NestList[Cos, 1., 20], PlotRange -> All]
 :align: center
 ![Lomljenka skozi prvih enaindvajset členov zaporedja, ki se izmenično nad in pod vrednostjo 0.739 približujejo negibni točki kosinusa](12-mathematica-3/ponavljanje-kosinusa.png)
 
-&nbsp; Členi zaporedja se izmenično približujejo negibni točki
+&nbsp; Členi zaporedja se negibni točki približujejo izmenično od zgoraj in od spodaj
 :::
 
 ## Animiranje
