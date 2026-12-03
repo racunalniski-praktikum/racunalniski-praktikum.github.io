@@ -181,4 +181,3 @@ Legacy material that is not in the tree:
 - reveal.js loaded from CDN vs vendored.
 - `zbornica/vaje/` contains instructor-facing solutions — confirm they may be public, or drop that unit, **before it migrates**. Its `00-izvedba-vaj.md` is now safe to drop in that sense: its ideas are recorded in *To do: the README* in `MIGRATION.md` and in *Course principles*.
 - Cruft in `ucbenik/`: `ucbenik/00-razno/` scratch directory — keep, move, or delete.
-- `ucbenik/_config.yml` still points to the old repo URL (`katjabercic/racunalniski-praktikum`) — fix when migrating book config.

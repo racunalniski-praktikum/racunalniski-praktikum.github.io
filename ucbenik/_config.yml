@@ -1,13 +1,13 @@
 title: Računalniški praktikum
 author: Katja Berčič, Matija Pretnar
-copyright: "2024"
+copyright: "2024–2026"
 
 # Skrita poglavja se sploh ne zgradijo: brez strani, brez iskalnega indeksa.
 # Poglavje razkrijemo tako, da ga odstranimo od tod IN odkomentiramo v _toc.yml.
 exclude_patterns:
   - 13-animiranje-vektorji-matrike.md
 repository:
-  url: 'https://github.com/katjabercic/racunalniski-praktikum'
+  url: 'https://github.com/racunalniski-praktikum/racunalniski-praktikum.github.io'
 
 # Prosojnice iz imenika predavanja/ objavimo skupaj z učbenikom.
 sphinx:

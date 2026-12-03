@@ -6,7 +6,7 @@ project:
   # description:
   # keywords: []
   # authors: []
-  github: https://github.com/katjabercic/racunalniski-praktikum
+  github: https://github.com/racunalniski-praktikum/racunalniski-praktikum.github.io
   # To autogenerate a Table of Contents, run "myst init --write-toc"
 site:
   template: book-theme
