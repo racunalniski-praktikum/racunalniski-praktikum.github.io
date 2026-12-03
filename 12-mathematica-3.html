@@ -1,0 +1,829 @@
+
+<!DOCTYPE html>
+
+
+<html lang="sl" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Mathematica 3 &#8212; Računalniški praktikum</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/ucbenik.css?v=eb76cb1f" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=a3a20203"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=25418326"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=852ec8ec"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '12-mathematica-3';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Abecedni seznam" href="genindex.html" />
+    <link rel="search" title="Išči" href="search.html" />
+    <link rel="next" title="Nameščanje programske opreme" href="A-programska-oprema.html" />
+    <link rel="prev" title="Mathematica 2" href="11-mathematica-2.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="sl"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Išči" aria-label="Išči" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Išči</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Išči" aria-label="Išči" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Išči</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="00-uvod.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Računalniški praktikum</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Išči" aria-label="Išči" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Išči</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="00-uvod.html">
+                    Uvod
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Osnovne veščine</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01-besedilne-datoteke.html">Besedilne datoteke</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02-ukazna-vrstica.html">Ukazna vrstica</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03-upravljanje-razlicic.html">Upravljanje različic</a></li>
+<li class="toctree-l1"><a class="reference internal" href="04-html.html">Označevalni jezik HTML</a></li>
+<li class="toctree-l1"><a class="reference internal" href="13-utrdimo-osnove.html">Utrdimo osnove</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Matematični dokumenti</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="05-latex.html">Uvod v LaTeX</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06-sklicevanje-in-definicije.html">Sklicevanje in definicije</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07-slike.html">Slike</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08-predstavitve.html">Predstavitve</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Preglednice</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="09-preglednice.html">Preglednice</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Simbolno računanje</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="10-mathematica-1.html">Mathematica 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="11-mathematica-2.html">Mathematica 2</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Mathematica 3</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Plonkci in ostali dodatki</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="A-programska-oprema.html">Nameščanje programske opreme</a></li>
+<li class="toctree-l1"><a class="reference internal" href="B-tipkovnica.html">Plonkec za uporabo tipkovnice</a></li>
+<li class="toctree-l1"><a class="reference internal" href="C-ukazna-vrstica.html">Plonkec za ukazno vrstico</a></li>
+<li class="toctree-l1"><a class="reference internal" href="D-paleta-ukazov.html">Paleta ukazov</a></li>
+<li class="toctree-l1"><a class="reference internal" href="E-posta.html">Pisanje e-pošte profesorjem in asistentom</a></li>
+<li class="toctree-l1"><a class="reference internal" href="F-pogosta-vprasanja.html">Pogosta vprašanja</a></li>
+<li class="toctree-l1"><a class="reference internal" href="G-git.html">Plonkec za Git</a></li>
+<li class="toctree-l1"><a class="reference internal" href="H-regex.html">Regularni izrazi</a></li>
+<li class="toctree-l1"><a class="reference internal" href="L-latex.html">LaTeX: pogosta vprašanja in reševanje težav</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Prenesite to stran">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/12-mathematica-3.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Prenesite izvorno datoteko"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Natisni v PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Celozaslonski način"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Išči" aria-label="Išči" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Mathematica 3</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Vsebina </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#anonimne-funkcije">Anonimne funkcije</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ponavljanje-korakov">Ponavljanje korakov</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#nest-in-nestlist"><code class="docutils literal notranslate"><span class="pre">Nest</span></code> in <code class="docutils literal notranslate"><span class="pre">NestList</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#fixedpoint"><code class="docutils literal notranslate"><span class="pre">FixedPoint</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zlaganje-seznamov">Zlaganje seznamov</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#risanje-zaporedij">Risanje zaporedij</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#animiranje">Animiranje</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#primer-tangenta">Primer: tangenta</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#primer-zaporedje-z-drsnikom">Primer: zaporedje z drsnikom</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#naloge">Naloge</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="mathematica-3">
+<h1>Mathematica 3<a class="headerlink" href="#mathematica-3" title="Link to this heading">#</a></h1>
+<div class="important admonition">
+<p class="admonition-title">Programska oprema</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="A-programska-oprema.html#namestitev-mathematica"><span class="std std-ref">Mathematica</span></a></p></li>
+</ul>
+</div>
+<section id="anonimne-funkcije">
+<h2>Anonimne funkcije<a class="headerlink" href="#anonimne-funkcije" title="Link to this heading">#</a></h2>
+<p>Funkcije, ki ste jih v prejšnjem poglavju podajali funkcijama <code class="docutils literal notranslate"><span class="pre">Map</span></code> in <code class="docutils literal notranslate"><span class="pre">Select</span></code>, so imele ime.
+Funkcijo, ki jo potrebujete le enkrat, lahko zapišete tudi brez imena, kot <em>anonimno funkcijo</em> (angl. <em>pure function</em>).
+Anonimno funkcijo zapišete s puščico <code class="docutils literal notranslate"><span class="pre">|-&gt;</span></code>, ki ustreza puščici <span class="math notranslate nohighlight">\(\mapsto\)</span>, ki ste je že navajeni iz matematičnih predmetov.
+Funkcija <span class="math notranslate nohighlight">\(x \mapsto x^2\)</span> je na primer v Mathematici <code class="docutils literal notranslate"><span class="pre">x</span> <span class="pre">|-&gt;</span> <span class="pre">x^2</span></code>, s spremenljivko na levi strani puščice in predpisom na desni.
+Ko napišete znake <code class="docutils literal notranslate"><span class="pre">|</span></code>, <code class="docutils literal notranslate"><span class="pre">-</span></code> in <code class="docutils literal notranslate"><span class="pre">&gt;</span></code>, jih Mathematica združi v <code class="docutils literal notranslate"><span class="pre">↦</span></code>.
+Pazite, da te puščice ne zamešate s puščico <code class="docutils literal notranslate"><span class="pre">-&gt;</span></code> iz prepisovalnih pravil.
+V dokumentaciji boste pogosteje srečali krajši zapis, v katerem spremenljivko označuje znak <code class="docutils literal notranslate"><span class="pre">#</span></code>, konec funkcije pa znak <code class="docutils literal notranslate"><span class="pre">&amp;</span></code>. Če ima funkcija več spremenljivk, jih naštejete v seznamu, v krajšem zapisu pa jih označujejo <code class="docutils literal notranslate"><span class="pre">#1</span></code>, <code class="docutils literal notranslate"><span class="pre">#2</span></code> in tako naprej.</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">prastevila</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Select</span><span class="p">[</span><span class="n">Range</span><span class="p">[</span><span class="mi">50</span><span class="p">],</span><span class="w"> </span><span class="n">PrimeQ</span><span class="p">]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="mi">7</span><span class="p">,</span><span class="w"> </span><span class="mi">11</span><span class="p">,</span><span class="w"> </span><span class="mi">13</span><span class="p">,</span><span class="w"> </span><span class="mi">17</span><span class="p">,</span><span class="w"> </span><span class="mi">19</span><span class="p">,</span><span class="w"> </span><span class="mi">23</span><span class="p">,</span><span class="w"> </span><span class="mi">29</span><span class="p">,</span><span class="w"> </span><span class="mi">31</span><span class="p">,</span><span class="w"> </span><span class="mi">37</span><span class="p">,</span><span class="w"> </span><span class="mi">41</span><span class="p">,</span><span class="w"> </span><span class="mi">43</span><span class="p">,</span><span class="w"> </span><span class="mi">47</span><span class="p">}</span>
+
+<span class="n">In</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Select</span><span class="p">[</span><span class="n">prastevila</span><span class="p">,</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">|-&gt;</span><span class="w"> </span><span class="n">Mod</span><span class="p">[</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">]</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">1</span><span class="p">]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="mi">13</span><span class="p">,</span><span class="w"> </span><span class="mi">17</span><span class="p">,</span><span class="w"> </span><span class="mi">29</span><span class="p">,</span><span class="w"> </span><span class="mi">37</span><span class="p">,</span><span class="w"> </span><span class="mi">41</span><span class="p">}</span>
+
+<span class="n">In</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Map</span><span class="p">[</span><span class="n">x</span><span class="w"> </span><span class="o">|-&gt;</span><span class="w"> </span><span class="n">x</span><span class="o">^</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">}]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w"> </span><span class="mi">9</span><span class="p">}</span>
+
+<span class="n">In</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Map</span><span class="p">[</span><span class="nv">#</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">&amp;</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">}]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w"> </span><span class="mi">9</span><span class="p">}</span>
+
+<span class="n">In</span><span class="p">[</span><span class="mi">5</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Select</span><span class="p">[</span><span class="n">prastevila</span><span class="p">,</span><span class="w"> </span><span class="n">Mod</span><span class="p">[</span><span class="nv">#</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">]</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="o">&amp;</span><span class="p">]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">5</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="mi">13</span><span class="p">,</span><span class="w"> </span><span class="mi">17</span><span class="p">,</span><span class="w"> </span><span class="mi">29</span><span class="p">,</span><span class="w"> </span><span class="mi">37</span><span class="p">,</span><span class="w"> </span><span class="mi">41</span><span class="p">}</span>
+</pre></div>
+</div>
+<p>Anonimno funkcijo lahko pokličete tudi neposredno tako,
+da jo postavite med okrogle oklepaje, argumente pa podate v oglatih oklepajih.</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">6</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="p">({</span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="p">}</span><span class="w"> </span><span class="o">|-&gt;</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="n">b</span><span class="p">)[</span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">6</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="mi">11</span>
+
+<span class="n">In</span><span class="p">[</span><span class="mi">7</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="p">(</span><span class="nv">#1</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="nv">#2</span><span class="w"> </span><span class="o">&amp;</span><span class="p">)[</span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">7</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="mi">11</span>
+</pre></div>
+</div>
+</section>
+<section id="ponavljanje-korakov">
+<h2>Ponavljanje korakov<a class="headerlink" href="#ponavljanje-korakov" title="Link to this heading">#</a></h2>
+<p>Veliko zaporedij nastane tako, da isti korak ponavljate na dosedanjem rezultatu, na primer <span class="math notranslate nohighlight">\(x \mapsto 2x\)</span> ali <span class="math notranslate nohighlight">\(x \mapsto \cos x\)</span>. Za take primere ima Mathematica funkcije, kot so <code class="docutils literal notranslate"><span class="pre">Nest</span></code>, <code class="docutils literal notranslate"><span class="pre">NestList</span></code> in <code class="docutils literal notranslate"><span class="pre">FixedPoint</span></code>, ki kot argument sprejmejo funkcijo, ki naredi en korak.</p>
+<section id="nest-in-nestlist">
+<h3><code class="docutils literal notranslate"><span class="pre">Nest</span></code> in <code class="docutils literal notranslate"><span class="pre">NestList</span></code><a class="headerlink" href="#nest-in-nestlist" title="Link to this heading">#</a></h3>
+<p>Funkcija <code class="docutils literal notranslate"><span class="pre">Nest</span></code> dano funkcijo (prvi argument) uporabi na začetni vrednosti (drugi argument), nato na rezultatu, nato na novem rezultatu in tako naprej, dokler ne naredi podanega števila korakov (tretji argument).
+<code class="docutils literal notranslate"><span class="pre">NestList</span></code> vrne seznam vseh vmesnih rezultatov, vključno z začetno vrednostjo.</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">8</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Nest</span><span class="p">[</span><span class="n">x</span><span class="w"> </span><span class="o">|-&gt;</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">8</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="mi">1024</span>
+
+<span class="n">In</span><span class="p">[</span><span class="mi">9</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">NestList</span><span class="p">[</span><span class="n">x</span><span class="w"> </span><span class="o">|-&gt;</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">9</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w"> </span><span class="mi">16</span><span class="p">,</span><span class="w"> </span><span class="mi">32</span><span class="p">,</span><span class="w"> </span><span class="mi">64</span><span class="p">,</span><span class="w"> </span><span class="mi">128</span><span class="p">,</span><span class="w"> </span><span class="mi">256</span><span class="p">,</span><span class="w"> </span><span class="mi">512</span><span class="p">,</span><span class="w"> </span><span class="mi">1024</span><span class="p">}</span>
+</pre></div>
+</div>
+<p>Tudi funkcija <code class="docutils literal notranslate"><span class="pre">FindRoot</span></code>, ki ste jo spoznali v prejšnjem poglavju, rešitev išče s ponavljanjem koraka, z različico Newtonove metode.
+Tangenta na graf funkcije <span class="math notranslate nohighlight">\(f\)</span> v točki z absciso <span class="math notranslate nohighlight">\(x\)</span> seka abscisno os pri <span class="math notranslate nohighlight">\(x - f(x)/f'(x)\)</span>, ki je običajno bližje ničli funkcije <span class="math notranslate nohighlight">\(f\)</span> kot <span class="math notranslate nohighlight">\(x\)</span>.
+Ta korak ponavlja funkcija <code class="docutils literal notranslate"><span class="pre">NestList</span></code>:</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">10</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">f</span><span class="p">[</span><span class="nv">x_</span><span class="p">]</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">x</span><span class="o">^</span><span class="mi">2</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">2</span>
+
+<span class="n">In</span><span class="p">[</span><span class="mi">11</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">NestList</span><span class="p">[</span><span class="n">x</span><span class="w"> </span><span class="o">|-&gt;</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">f</span><span class="p">[</span><span class="n">x</span><span class="p">]</span><span class="o">/</span><span class="n">f</span><span class="o">'</span><span class="p">[</span><span class="n">x</span><span class="p">],</span><span class="w"> </span><span class="mf">1.</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">11</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mf">1.</span><span class="p">,</span><span class="w"> </span><span class="mf">1.5</span><span class="p">,</span><span class="w"> </span><span class="mf">1.41667</span><span class="p">,</span><span class="w"> </span><span class="mf">1.41422</span><span class="p">,</span><span class="w"> </span><span class="mf">1.41421</span><span class="p">,</span><span class="w"> </span><span class="mf">1.41421</span><span class="p">}</span>
+
+<span class="n">In</span><span class="p">[</span><span class="mi">12</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">NestList</span><span class="p">[</span><span class="n">x</span><span class="w"> </span><span class="o">|-&gt;</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">f</span><span class="p">[</span><span class="n">x</span><span class="p">]</span><span class="o">/</span><span class="n">f</span><span class="o">'</span><span class="p">[</span><span class="n">x</span><span class="p">],</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">12</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">17</span><span class="o">/</span><span class="mi">12</span><span class="p">,</span><span class="w"> </span><span class="mi">577</span><span class="o">/</span><span class="mi">408</span><span class="p">}</span>
+</pre></div>
+</div>
+<p>Funkciji <code class="docutils literal notranslate"><span class="pre">Nest</span></code> in <code class="docutils literal notranslate"><span class="pre">NestList</span></code> lahko uporabljate tudi, kadar je člen odvisen od več prejšnjih členov.
+Členi Fibonaccijevega zaporedja so na primer odvisni od dveh prejšnjih.
+V takem primeru funkciji <code class="docutils literal notranslate"><span class="pre">NestList</span></code> kot začetno vrednost podate par zaporednih členov, korak pa iz para <code class="docutils literal notranslate"><span class="pre">p</span></code> izračuna naslednji par.
+Z <code class="docutils literal notranslate"><span class="pre">Map[First,</span> <span class="pre">pari]</span></code> lahko potem iz parov izberete samo člene zaporedja.</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">13</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">pari</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">NestList</span><span class="p">[</span><span class="n">p</span><span class="w"> </span><span class="o">|-&gt;</span><span class="w"> </span><span class="p">{</span><span class="n">p</span><span class="p">[[</span><span class="mi">2</span><span class="p">]],</span><span class="w"> </span><span class="n">p</span><span class="p">[[</span><span class="mi">1</span><span class="p">]]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">p</span><span class="p">[[</span><span class="mi">2</span><span class="p">]]},</span><span class="w"> </span><span class="p">{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">},</span><span class="w"> </span><span class="mi">9</span><span class="p">]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">13</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="p">{{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="mi">8</span><span class="p">,</span><span class="w"> </span><span class="mi">13</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="mi">13</span><span class="p">,</span><span class="w"> </span><span class="mi">21</span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="mi">21</span><span class="p">,</span><span class="w"> </span><span class="mi">34</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="mi">34</span><span class="p">,</span><span class="w"> </span><span class="mi">55</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="mi">55</span><span class="p">,</span><span class="w"> </span><span class="mi">89</span><span class="p">}}</span>
+
+<span class="n">In</span><span class="p">[</span><span class="mi">14</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Map</span><span class="p">[</span><span class="n">First</span><span class="p">,</span><span class="w"> </span><span class="n">pari</span><span class="p">]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">14</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w"> </span><span class="mi">13</span><span class="p">,</span><span class="w"> </span><span class="mi">21</span><span class="p">,</span><span class="w"> </span><span class="mi">34</span><span class="p">,</span><span class="w"> </span><span class="mi">55</span><span class="p">}</span>
+</pre></div>
+</div>
+<p>Enako zaporedje izračuna definicija <code class="docutils literal notranslate"><span class="pre">fib</span></code> iz prejšnjega poglavja, vendar veliko počasneje.
+Prepisovalno pravilo <code class="docutils literal notranslate"><span class="pre">fib[n_]</span> <span class="pre">:=</span> <span class="pre">fib[n</span> <span class="pre">-</span> <span class="pre">1]</span> <span class="pre">+</span> <span class="pre">fib[n</span> <span class="pre">-</span> <span class="pre">2]</span></code> prepiše člen v vsoto obeh prejšnjih, vsakega od njiju spet v vsoto njegovih dveh prejšnjih, zato Mathematica iste člene računa znova in znova.
+Pri računanju <code class="docutils literal notranslate"><span class="pre">fib[30]</span></code> se <code class="docutils literal notranslate"><span class="pre">fib</span></code> pokliče več kot milijonkrat, <code class="docutils literal notranslate"><span class="pre">NestList</span></code> pa za isti člen naredi 29 korakov.</p>
+</section>
+<section id="fixedpoint">
+<h3><code class="docutils literal notranslate"><span class="pre">FixedPoint</span></code><a class="headerlink" href="#fixedpoint" title="Link to this heading">#</a></h3>
+<p>V prejšnjem poglavju ste rešitev enačbe <span class="math notranslate nohighlight">\(\cos x = x\)</span> poiskali s funkcijo <code class="docutils literal notranslate"><span class="pre">FindRoot</span></code>.
+Isto število dobite, če ponavljate korak <span class="math notranslate nohighlight">\(x \mapsto \cos x\)</span>:</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">15</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">NestList</span><span class="p">[</span><span class="n">Cos</span><span class="p">,</span><span class="w"> </span><span class="mf">1.</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">15</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mf">1.</span><span class="p">,</span><span class="w"> </span><span class="mf">0.540302</span><span class="p">,</span><span class="w"> </span><span class="mf">0.857553</span><span class="p">,</span><span class="w"> </span><span class="mf">0.65429</span><span class="p">,</span><span class="w"> </span><span class="mf">0.79348</span><span class="p">,</span><span class="w"> </span><span class="mf">0.701369</span><span class="p">,</span>
+<span class="w">  </span><span class="mf">0.76396</span><span class="p">,</span><span class="w"> </span><span class="mf">0.722102</span><span class="p">,</span><span class="w"> </span><span class="mf">0.750418</span><span class="p">,</span><span class="w"> </span><span class="mf">0.731404</span><span class="p">,</span><span class="w"> </span><span class="mf">0.744237</span><span class="p">}</span>
+</pre></div>
+</div>
+<p>Členi tega zaporedja se približujejo številu, ki ga kosinus ne spremeni, oz. <em>negibni točki</em> (angl. <em>fixed point</em>) kosinusa.
+Tako točko lahko izračunate s funkcijo <code class="docutils literal notranslate"><span class="pre">FixedPoint</span></code>, ki sprejme funkcijo in začetno vrednost.
+Pomembno je, da začetno vrednost zapišete z decimalno piko, da bo Mathematica računala numerično.
+Z natančno začetno vrednostjo <code class="docutils literal notranslate"><span class="pre">1</span></code> kosinusa ne izračuna, ampak sestavlja vse daljše izraze. Ker se ti izrazi nikoli ne ponovijo, se <code class="docutils literal notranslate"><span class="pre">FixedPoint</span></code> z natančno začetno vrednostjo nikoli ne ustavi.</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">16</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">FixedPoint</span><span class="p">[</span><span class="n">Cos</span><span class="p">,</span><span class="w"> </span><span class="mf">1.</span><span class="p">]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">16</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="mf">0.739085</span>
+
+<span class="n">In</span><span class="p">[</span><span class="mi">17</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Nest</span><span class="p">[</span><span class="n">Cos</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">17</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="n">Cos</span><span class="p">[</span><span class="n">Cos</span><span class="p">[</span><span class="n">Cos</span><span class="p">[</span><span class="mi">1</span><span class="p">]]]</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="zlaganje-seznamov">
+<h2>Zlaganje seznamov<a class="headerlink" href="#zlaganje-seznamov" title="Link to this heading">#</a></h2>
+<p>Funkcija <code class="docutils literal notranslate"><span class="pre">Fold</span></code> sprejme funkcijo dveh argumentov, začetno vrednost in seznam.
+Funkcijo najprej uporabi na začetni vrednosti in prvem elementu seznama, nato na rezultatu in drugem elementu in tako naprej do konca seznama.
+Za razliko od <code class="docutils literal notranslate"><span class="pre">Nest</span></code> funkcija torej poleg dosedanjega rezultata dobi še naslednji element seznama.
+<code class="docutils literal notranslate"><span class="pre">FoldList</span></code> vrne seznam vseh vmesnih rezultatov, vključno z začetno vrednostjo.
+Spodnja klica iz seznama števk sestavita število tako, da anonimna funkcija dosedanjo vrednost <code class="docutils literal notranslate"><span class="pre">v</span></code> pomnoži z 10 in ji prišteje naslednjo števko <code class="docutils literal notranslate"><span class="pre">c</span></code>.
+<code class="docutils literal notranslate"><span class="pre">Fold</span></code> vrne končno število, <code class="docutils literal notranslate"><span class="pre">FoldList</span></code> pa seznam vmesnih rezultatov.</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">18</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Fold</span><span class="p">[{</span><span class="n">v</span><span class="p">,</span><span class="w"> </span><span class="n">c</span><span class="p">}</span><span class="w"> </span><span class="o">|-&gt;</span><span class="w"> </span><span class="mi">10</span><span class="w"> </span><span class="n">v</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">c</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">}]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">18</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="mi">123</span>
+
+<span class="n">In</span><span class="p">[</span><span class="mi">19</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">FoldList</span><span class="p">[{</span><span class="n">v</span><span class="p">,</span><span class="w"> </span><span class="n">c</span><span class="p">}</span><span class="w"> </span><span class="o">|-&gt;</span><span class="w"> </span><span class="mi">10</span><span class="w"> </span><span class="n">v</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">c</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">}]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">19</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">12</span><span class="p">,</span><span class="w"> </span><span class="mi">123</span><span class="p">}</span>
+</pre></div>
+</div>
+<p>Delne vsote seznama dobite, če dosedanji vsoti prištejete naslednji element. Anonimna funkcija <code class="docutils literal notranslate"><span class="pre">{s,</span> <span class="pre">a}</span> <span class="pre">|-&gt;</span> <span class="pre">s</span> <span class="pre">+</span> <span class="pre">a</span></code> je seštevanje, ki ga običajno zapišete z znakom <code class="docutils literal notranslate"><span class="pre">+</span></code>, v Mathematici pa ima ime <code class="docutils literal notranslate"><span class="pre">Plus</span></code>. <code class="docutils literal notranslate"><span class="pre">FoldList</span></code> pred delnimi vsotami vrne še začetno vrednost (v spodnjem primeru je to <code class="docutils literal notranslate"><span class="pre">0</span></code>).</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">20</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">FoldList</span><span class="p">[{</span><span class="n">s</span><span class="p">,</span><span class="w"> </span><span class="n">a</span><span class="p">}</span><span class="w"> </span><span class="o">|-&gt;</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">}]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">20</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">6</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">}</span>
+
+<span class="n">In</span><span class="p">[</span><span class="mi">21</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">FoldList</span><span class="p">[</span><span class="n">Plus</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">}]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">21</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">6</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">}</span>
+</pre></div>
+</div>
+<p>Ker delne vsote pogosto potrebujete, jih brez začetne vrednosti vrne tudi vgrajena funkcija <code class="docutils literal notranslate"><span class="pre">Accumulate</span></code>:</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">22</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Accumulate</span><span class="p">[{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">}]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">22</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">6</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">}</span>
+
+<span class="n">In</span><span class="p">[</span><span class="mi">23</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Accumulate</span><span class="p">[</span><span class="n">Table</span><span class="p">[</span><span class="mi">1</span><span class="o">/</span><span class="n">k</span><span class="o">^</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="n">k</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">}]]</span>
+<span class="n">Out</span><span class="p">[</span><span class="mi">23</span><span class="p">]</span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="o">/</span><span class="mi">4</span><span class="p">,</span><span class="w"> </span><span class="mi">49</span><span class="o">/</span><span class="mi">36</span><span class="p">,</span><span class="w"> </span><span class="mi">205</span><span class="o">/</span><span class="mi">144</span><span class="p">,</span><span class="w"> </span><span class="mi">5269</span><span class="o">/</span><span class="mi">3600</span><span class="p">}</span>
+</pre></div>
+</div>
+</section>
+<section id="risanje-zaporedij">
+<h2>Risanje zaporedij<a class="headerlink" href="#risanje-zaporedij" title="Link to this heading">#</a></h2>
+<p>Funkcija <code class="docutils literal notranslate"><span class="pre">ListPlot</span></code> nariše seznam števil kot točke, tako da prvi element nariše nad 1, drugega nad 2 in tako naprej.
+Spodnji klic nariše prvih petdeset delnih vsot vrste <span class="math notranslate nohighlight">\(\sum_{k=1}^\infty 1/k^2\)</span> iz prejšnjega razdelka.
+Z nastavitvijo <code class="docutils literal notranslate"><span class="pre">Epilog</span></code> kot v prejšnjem poglavju doda rdečo daljico na višini <span class="math notranslate nohighlight">\(\pi^2/6\)</span>, ki je vsota vrste.
+Nastavitev <code class="docutils literal notranslate"><span class="pre">PlotRange</span></code> je tu potrebna, ker Mathematica prikazani del navpične osi izbere samo glede na točke.
+Brez nje bi bila daljica nad robom slike, točke daleč od ostalih pa bi Mathematica izpustila.</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">24</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">delne</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Accumulate</span><span class="p">[</span><span class="n">Table</span><span class="p">[</span><span class="mi">1</span><span class="o">/</span><span class="n">k</span><span class="o">^</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="n">k</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">50</span><span class="p">}]];</span>
+
+<span class="n">In</span><span class="p">[</span><span class="mi">25</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">ListPlot</span><span class="p">[</span>
+<span class="w">  </span><span class="n">delne</span><span class="p">,</span>
+<span class="w">  </span><span class="n">Epilog</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">{</span><span class="n">Red</span><span class="p">,</span><span class="w"> </span><span class="n">Line</span><span class="p">[{{</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="n">Pi</span><span class="o">^</span><span class="mi">2</span><span class="o">/</span><span class="mi">6</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="mi">50</span><span class="p">,</span><span class="w"> </span><span class="n">Pi</span><span class="o">^</span><span class="mi">2</span><span class="o">/</span><span class="mi">6</span><span class="p">}}]},</span>
+<span class="w">  </span><span class="n">PlotRange</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">{</span><span class="mf">0.9</span><span class="p">,</span><span class="w"> </span><span class="mf">1.7</span><span class="p">}</span>
+<span class="p">]</span>
+</pre></div>
+</div>
+<figure class="align-center" id="slika-delne-vsote" style="width: 50%">
+<img alt="Prvih petdeset delnih vsot vrste 1/k² kot točke, ki se od spodaj približujejo rdeči daljici na višini π²/6" src="_images/delne-vsote.png" />
+<figcaption>
+<p><span class="caption-number">Slika 20 </span><span class="caption-text">  Delne vsote se približujejo vsoti vrste, vendar je ne dosežejo</span><a class="headerlink" href="#slika-delne-vsote" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Funkcija <code class="docutils literal notranslate"><span class="pre">ListLinePlot</span></code> točke poveže v lomljenko.
+Lomljenka zaporedja iz razdelka o <code class="docutils literal notranslate"><span class="pre">FixedPoint</span></code> pokaže, kako se členi negibni točki kosinusa približujejo izmenično od zgoraj in od spodaj.
+Nastavitev <code class="docutils literal notranslate"><span class="pre">PlotRange</span> <span class="pre">-&gt;</span> <span class="pre">All</span></code> prikaže vse točke, tudi prve tri, ki so daleč od ostalih:</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">26</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">ListLinePlot</span><span class="p">[</span><span class="n">NestList</span><span class="p">[</span><span class="n">Cos</span><span class="p">,</span><span class="w"> </span><span class="mf">1.</span><span class="p">,</span><span class="w"> </span><span class="mi">20</span><span class="p">],</span><span class="w"> </span><span class="n">PlotRange</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">All</span><span class="p">]</span>
+</pre></div>
+</div>
+<figure class="align-center" id="slika-ponavljanje-kosinusa" style="width: 50%">
+<img alt="Lomljenka skozi prvih enaindvajset členov zaporedja, ki se izmenično nad in pod vrednostjo 0.739 približujejo negibni točki kosinusa" src="_images/ponavljanje-kosinusa.png" />
+<figcaption>
+<p><span class="caption-number">Slika 21 </span><span class="caption-text">  Členi zaporedja se negibni točki približujejo izmenično od zgoraj in od spodaj</span><a class="headerlink" href="#slika-ponavljanje-kosinusa" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="animiranje">
+<h2>Animiranje<a class="headerlink" href="#animiranje" title="Link to this heading">#</a></h2>
+<p>S funkcijo <code class="docutils literal notranslate"><span class="pre">Manipulate</span></code> lahko grafe in slike animirate.
+Poleg grafa ali slike nariše še drsnik, s katerim izberete vrednost parametra.
+Prvi argument je graf ali slika, drugi pa seznam, ki pove, kateri parameter spreminjate in v katerih mejah.
+Zapišete ga enako kot pri funkciji <code class="docutils literal notranslate"><span class="pre">Table</span></code>.
+V spodnjem primeru je to <code class="docutils literal notranslate"><span class="pre">{n,</span> <span class="pre">1,</span> <span class="pre">4,</span> <span class="pre">1}</span></code>, torej <code class="docutils literal notranslate"><span class="pre">n</span></code> teče od <code class="docutils literal notranslate"><span class="pre">1</span></code> do <code class="docutils literal notranslate"><span class="pre">4</span></code> s korakom <code class="docutils literal notranslate"><span class="pre">1</span></code>.
+Če želite spreminjati več parametrov, za vsakega dodate svoj seznam.</p>
+<p><code class="docutils literal notranslate"><span class="pre">Plot</span></code> vsakič sproti izbere, kateri del navpične osi bo prikazan.
+Pri <code class="docutils literal notranslate"><span class="pre">x^n</span></code> je za liha <code class="docutils literal notranslate"><span class="pre">n</span></code> prikazan interval od <code class="docutils literal notranslate"><span class="pre">-1</span></code> do <code class="docutils literal notranslate"><span class="pre">1</span></code>, za soda pa od <code class="docutils literal notranslate"><span class="pre">0</span></code> do <code class="docutils literal notranslate"><span class="pre">1</span></code>, zato graf ob premiku drsnika poskoči.
+Interval določite z nastavitvijo <code class="docutils literal notranslate"><span class="pre">PlotRange</span></code>.</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">27</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Manipulate</span><span class="p">[</span><span class="n">Plot</span><span class="p">[</span><span class="n">x</span><span class="o">^</span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="mi">-1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">}],</span><span class="w"> </span><span class="p">{</span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">}]</span>
+
+<span class="n">In</span><span class="p">[</span><span class="mi">28</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Manipulate</span><span class="p">[</span><span class="n">Plot</span><span class="p">[</span><span class="n">x</span><span class="o">^</span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="mi">-1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">},</span><span class="w"> </span><span class="n">PlotRange</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">{</span><span class="mi">-1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">}],</span><span class="w"> </span><span class="p">{</span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">}]</span>
+</pre></div>
+</div>
+<figure class="align-center" id="slika-drsnik-potence" style="width: 50%">
+<img alt="Okno Manipulate z drsnikom za n nad grafom funkcije x³ na intervalu od −1 do 1" src="_images/drsnik-potence.png" />
+<figcaption>
+<p><span class="caption-number">Slika 22 </span><span class="caption-text">  Drsnik nad grafom, z nastavljenim prikazanim intervalom</span><a class="headerlink" href="#slika-drsnik-potence" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Če korak izpustite, se drsnik premika zvezno:</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">29</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Manipulate</span><span class="p">[</span><span class="n">Plot</span><span class="p">[</span><span class="n">Sin</span><span class="p">[</span><span class="n">a</span><span class="w"> </span><span class="n">x</span><span class="p">],</span><span class="w"> </span><span class="p">{</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="n">Pi</span><span class="p">}],</span><span class="w"> </span><span class="p">{</span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">}]</span>
+</pre></div>
+</div>
+<p>Gumb s plusom ob drsniku odpre dodatne gumbe, med njimi tistega, ki zažene animacijo.</p>
+<section id="primer-tangenta">
+<h3>Primer: tangenta<a class="headerlink" href="#primer-tangenta" title="Link to this heading">#</a></h3>
+<p>Spodnji primer nariše animiran graf funkcije in tangento nanj, tako da lahko točko, v kateri se tangenta dotika grafa, izberete z drsnikom.</p>
+<p>Klic funkcije <code class="docutils literal notranslate"><span class="pre">Manipulate</span></code> s sliko iz več delov hitro postane dolg in nepregleden, zato je sliko z drsnikom bolje sestaviti v treh korakih.
+Najprej narišete sliko za eno samo vrednost parametra, na primer graf funkcije in tangento nanj v točki z absciso <code class="docutils literal notranslate"><span class="pre">1</span></code>.</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">30</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">g</span><span class="p">[</span><span class="nv">x_</span><span class="p">]</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">x</span><span class="o">^</span><span class="mi">3</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span>
+
+<span class="n">In</span><span class="p">[</span><span class="mi">31</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Plot</span><span class="p">[{</span><span class="n">g</span><span class="p">[</span><span class="n">x</span><span class="p">],</span><span class="w"> </span><span class="n">g</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">g</span><span class="o">'</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="p">(</span><span class="n">x</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">)},</span><span class="w"> </span><span class="p">{</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="mi">-2</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">}]</span>
+</pre></div>
+</div>
+<p>Nato sliko dopolnite z nastavitvami, kot je <code class="docutils literal notranslate"><span class="pre">PlotRange</span></code>, in z geometrijskimi objekti v nastavitvi <code class="docutils literal notranslate"><span class="pre">Epilog</span></code>.
+V spodnjem primeru <code class="docutils literal notranslate"><span class="pre">Epilog</span></code> doda rdečo točko, v kateri se tangenta dotika grafa:</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">32</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Plot</span><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span><span class="n">g</span><span class="p">[</span><span class="n">x</span><span class="p">],</span><span class="w"> </span><span class="n">g</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">g</span><span class="o">'</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="p">(</span><span class="n">x</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">)},</span>
+<span class="w">  </span><span class="p">{</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="mi">-2</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">},</span>
+<span class="w">  </span><span class="n">PlotRange</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">{</span><span class="mi">-4</span><span class="p">,</span><span class="w"> </span><span class="mi">6</span><span class="p">},</span>
+<span class="w">  </span><span class="n">Epilog</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">{</span><span class="n">Red</span><span class="p">,</span><span class="w"> </span><span class="n">PointSize</span><span class="p">[</span><span class="n">Large</span><span class="p">],</span><span class="w"> </span><span class="n">Point</span><span class="p">[{</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">g</span><span class="p">[</span><span class="mi">1</span><span class="p">]}]}</span>
+<span class="p">]</span>
+</pre></div>
+</div>
+<p>Na koncu število <code class="docutils literal notranslate"><span class="pre">1</span></code> povsod zamenjate s simbolom <code class="docutils literal notranslate"><span class="pre">a</span></code> in sliko animirate z <code class="docutils literal notranslate"><span class="pre">Manipulate</span></code> z drsnikom za <code class="docutils literal notranslate"><span class="pre">a</span></code>:</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">33</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Manipulate</span><span class="p">[</span>
+<span class="w">  </span><span class="n">Plot</span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="n">g</span><span class="p">[</span><span class="n">x</span><span class="p">],</span><span class="w"> </span><span class="n">g</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">g</span><span class="o">'</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="w"> </span><span class="p">(</span><span class="n">x</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">a</span><span class="p">)},</span>
+<span class="w">    </span><span class="p">{</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="mi">-2</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">},</span>
+<span class="w">    </span><span class="n">PlotRange</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">{</span><span class="mi">-4</span><span class="p">,</span><span class="w"> </span><span class="mi">6</span><span class="p">},</span>
+<span class="w">    </span><span class="n">Epilog</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">{</span><span class="n">Red</span><span class="p">,</span><span class="w"> </span><span class="n">PointSize</span><span class="p">[</span><span class="n">Large</span><span class="p">],</span><span class="w"> </span><span class="n">Point</span><span class="p">[{</span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="n">g</span><span class="p">[</span><span class="n">a</span><span class="p">]}]}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="p">{</span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="mi">-2</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">}</span>
+<span class="p">]</span>
+</pre></div>
+</div>
+<p>Tako se do zadnjega koraka ukvarjate z eno samo sliko, napake pa najdete, še preden dodate drsnik.</p>
+<figure class="align-center" id="slika-tangenta" style="width: 50%">
+<img alt="Okno Manipulate z drsnikom za a nad grafom funkcije x³ − 2x + 1, tangento nanj in rdečo točko dotika pri a = 1" src="_images/drsnik-tangenta.png" />
+<figcaption>
+<p><span class="caption-number">Slika 23 </span><span class="caption-text">  Tangenta, ki se premika z drsnikom</span><a class="headerlink" href="#slika-tangenta" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+</section>
+<section id="primer-zaporedje-z-drsnikom">
+<h3>Primer: zaporedje z drsnikom<a class="headerlink" href="#primer-zaporedje-z-drsnikom" title="Link to this heading">#</a></h3>
+<p>Drsnik lahko spreminja tudi začetno vrednost zaporedja.
+Spodnji primer nariše zaporedje Newtonove metode z začetno vrednostjo <code class="docutils literal notranslate"><span class="pre">x0</span></code> za funkcijo <span class="math notranslate nohighlight">\(f(x) = x^2 - 2\)</span>, ki je že definirana kot <code class="docutils literal notranslate"><span class="pre">f</span></code>:</p>
+<div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">In</span><span class="p">[</span><span class="mi">34</span><span class="p">]</span><span class="o">:=</span><span class="w"> </span><span class="n">Manipulate</span><span class="p">[</span>
+<span class="w">  </span><span class="n">ListLinePlot</span><span class="p">[</span>
+<span class="w">    </span><span class="n">NestList</span><span class="p">[</span><span class="n">x</span><span class="w"> </span><span class="o">|-&gt;</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">f</span><span class="p">[</span><span class="n">x</span><span class="p">]</span><span class="o">/</span><span class="n">f</span><span class="o">'</span><span class="p">[</span><span class="n">x</span><span class="p">],</span><span class="w"> </span><span class="n">x0</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">],</span>
+<span class="w">    </span><span class="n">PlotRange</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">{</span><span class="mi">-3</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="p">{</span><span class="n">x0</span><span class="p">,</span><span class="w"> </span><span class="mi">-3</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">}</span><span class="w"> </span><span class="c">(* Pri x0 = 0 je odvod enak 0, zato</span>
+<span class="c">    Mathematica javi napako, ker deli z 0. To je v redu. *)</span>
+<span class="p">]</span>
+</pre></div>
+</div>
+<figure class="align-center" id="slika-drsnik-newton" style="width: 50%">
+<img alt="Okno Manipulate z drsnikom za x0 in lomljenko devetih členov Newtonove metode, ki pri x0 = −0.5 skoči na −2.25 in se nato približa −1.414" src="_images/drsnik-newton.png" />
+<figcaption>
+<p><span class="caption-number">Slika 24 </span><span class="caption-text">  Z negativno začetno vrednostjo se zaporedje približa ničli <span class="math notranslate nohighlight">\(-\sqrt 2\)</span></span><a class="headerlink" href="#slika-drsnik-newton" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+</section>
+</section>
+<section id="naloge">
+<h2>Naloge<a class="headerlink" href="#naloge" title="Link to this heading">#</a></h2>
+<p>Rešite naloge v <a class="reference download internal" download="" href="_downloads/e295fbfd1d3680651f4816daa9179e66/mathematica3.nb"><span class="xref download myst">zvezku</span></a>.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="11-mathematica-2.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">nazaj</p>
+        <p class="prev-next-title">Mathematica 2</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="A-programska-oprema.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">naprej</p>
+        <p class="prev-next-title">Nameščanje programske opreme</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Vsebina
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#anonimne-funkcije">Anonimne funkcije</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ponavljanje-korakov">Ponavljanje korakov</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#nest-in-nestlist"><code class="docutils literal notranslate"><span class="pre">Nest</span></code> in <code class="docutils literal notranslate"><span class="pre">NestList</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#fixedpoint"><code class="docutils literal notranslate"><span class="pre">FixedPoint</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zlaganje-seznamov">Zlaganje seznamov</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#risanje-zaporedij">Risanje zaporedij</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#animiranje">Animiranje</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#primer-tangenta">Primer: tangenta</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#primer-zaporedje-z-drsnikom">Primer: zaporedje z drsnikom</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#naloge">Naloge</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Avtor Katja Berčič, Matija Pretnar
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2024–2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
