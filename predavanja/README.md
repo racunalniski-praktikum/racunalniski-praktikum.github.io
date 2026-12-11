@@ -29,12 +29,11 @@ Prosojnice in datoteke s predavanj pri predmetu Računalniški praktikum. Glavno
    - [prosojnice](08-predstavitve/prosojnice.pdf), sestavljene iz treh dokumentov v različnih temah in razmerjih: [`berlin-4-3.tex`](08-predstavitve/berlin-4-3.tex), [`berlin-16-9.tex`](08-predstavitve/berlin-16-9.tex), [`prosojnice.tex`](08-predstavitve/prosojnice.tex)
 9. Preglednice
    - anonimizirani rezultati predmeta: surovi podatki [`podatki.xlsx`](09-preglednice/podatki.xlsx) (tudi v CSV: [študenti](09-preglednice/studenti.csv), [domače naloge](09-preglednice/dn.csv), izpiti [1](09-preglednice/izpit-1.csv), [2](09-preglednice/izpit-2.csv), [3](09-preglednice/izpit-3.csv)) in urejena preglednica [`rezultati.xlsx`](09-preglednice/rezultati.xlsx)
-10. Mathematica 1: uvod
-    <!-- - [prosojnice](10-mathematica-1-uvod/…) -->
-11. Mathematica 2: tabele
-    <!-- - [prosojnice](11-mathematica-2-tabele/…) -->
-12. Mathematica 3: vizualizacija
-    <!-- - [prosojnice](12-mathematica-3-vizualizacija/…) -->
+10. Mathematica 1 (numerično in simbolno računanje, limite in integrali, seznami kot množice, prepisovalna pravila, risanje)
+    - [zvezek](10-mathematica-1/predavanje.nb)
+11. Mathematica 2 (prepisovalna pravila, definicije funkcij, tabele, takojšnje in zakasnjeno prirejanje, `Solve`, `Reduce`)
+    - [zvezek](11-mathematica-2/predavanje.nb)
+12. Mathematica 3
 13. Kako deluje UI?
     <!-- - [prosojnice](13-kako-deluje-ui/…) -->
 14. Lokalni modeli UI
