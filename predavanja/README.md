@@ -33,7 +33,8 @@ Prosojnice in datoteke s predavanj pri predmetu Računalniški praktikum. Glavno
     - [zvezek](10-mathematica-1/predavanje.nb)
 11. Mathematica 2 (prepisovalna pravila, definicije funkcij, tabele, takojšnje in zakasnjeno prirejanje, `Solve`, `Reduce`)
     - [zvezek](11-mathematica-2/predavanje.nb)
-12. Mathematica 3
+12. Mathematica 3 (`Manipulate`, tangenta in odvod, anonimne funkcije, Newtonova metoda z `NestList`, parametrične krivulje in ploskve, Möbiusov trak)
+    - [zvezek](12-mathematica-3/predavanje.nb)
 13. Kako deluje UI?
     <!-- - [prosojnice](13-kako-deluje-ui/…) -->
 14. Lokalni modeli UI
